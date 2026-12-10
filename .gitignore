@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+.env
+
+# PlatformIO / Arduino
+.pio/
+build/
+.vscode/
+
+# Python
+__pycache__/
+.venv/
+
+# Banco local e logs
+*.db
+*.log
+
+# Sistema
+Thumbs.db
+.DS_Store

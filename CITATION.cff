@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar este software, cite-o assim."
+title: "Sistema embarcado de monitoramento remoto para meliponicultura"
+type: software
+authors:
+  - family-names: "Silveira"
+    given-names: "Ruan da Silva"
+license: MIT
+version: "1.0-campanha"
+date-released: "2026-06-25"
+repository-code: "https://github.com/rusilveira/stingless-bee-iot"
+keywords:
+  - meliponicultura
+  - IoT
+  - ESP32
+  - LoRa
+  - monitoramento de colmeias

@@ -1,0 +1,9 @@
+# PlatformIO
+.pio/
+
+# VS Code
+.vscode/
+
+# Arquivos temporários
+*.log
+*.tmp
